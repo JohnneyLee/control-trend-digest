@@ -7,6 +7,14 @@
     <language>zh-CN</language>
     
     <item>
+      <title>四足与人形机器人强化学习运动控制日报 - 2026-11-30</title>
+      <link>https://JohnneyLee.github.io/control-trend-digest/daily/2026-11-30.html</link>
+      <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-11-30.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>入选 1 个仓库：laddermoon/combatbench</description>
+    </item>
+
+    <item>
       <title>四足与人形机器人强化学习运动控制日报 - 2026-11-29</title>
       <link>https://JohnneyLee.github.io/control-trend-digest/daily/2026-11-29.html</link>
       <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-11-29.html</guid>
@@ -236,14 +244,6 @@
       <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-11-01.html</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
       <description>入选 20 个仓库：fraisasghar/Autonomous-Vehicle-State-Estimation-Optimal-Control.、darshmenon/quadruped-robotics-stack、bardhh/cbfkit、rlxai/rbot、darshmenon/rosnav</description>
-    </item>
-
-    <item>
-      <title>控制理论导向 GitHub 趋势日报 - 2026-10-31</title>
-      <link>https://JohnneyLee.github.io/control-trend-digest/daily/2026-10-31.html</link>
-      <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-10-31.html</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
-      <description>入选 17 个仓库：fraisasghar/Autonomous-Vehicle-State-Estimation-Optimal-Control.、darshmenon/quadruped-robotics-stack、bardhh/cbfkit、rlxai/rbot、mohammadrezwankhan/matlab-simulink-energy-lab</description>
     </item>
   </channel>
 </rss>
