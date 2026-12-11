@@ -7,6 +7,14 @@
     <language>zh-CN</language>
     
     <item>
+      <title>四足与人形机器人强化学习运动控制日报 - 2026-12-12</title>
+      <link>https://JohnneyLee.github.io/control-trend-digest/daily/2026-12-12.html</link>
+      <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-12-12.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>入选 1 个仓库：JasonLiang12321/Gait_Studio</description>
+    </item>
+
+    <item>
       <title>四足与人形机器人强化学习运动控制日报 - 2026-12-11</title>
       <link>https://JohnneyLee.github.io/control-trend-digest/daily/2026-12-11.html</link>
       <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-12-11.html</guid>
@@ -236,14 +244,6 @@
       <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-11-13.html</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
       <description>入选 20 个仓库：fraisasghar/Autonomous-Vehicle-State-Estimation-Optimal-Control.、gazebosim/gz-sim、bardhh/cbfkit、acados/acados、omnilink-tech/omnisim</description>
-    </item>
-
-    <item>
-      <title>控制理论导向 GitHub 趋势日报 - 2026-11-12</title>
-      <link>https://JohnneyLee.github.io/control-trend-digest/daily/2026-11-12.html</link>
-      <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-11-12.html</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>入选 20 个仓库：fraisasghar/Autonomous-Vehicle-State-Estimation-Optimal-Control.、bardhh/cbfkit、acados/acados、omnilink-tech/omnisim、darshmenon/rosnav</description>
     </item>
   </channel>
 </rss>
