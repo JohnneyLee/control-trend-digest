@@ -7,6 +7,14 @@
     <language>zh-CN</language>
     
     <item>
+      <title>四足与人形机器人强化学习运动控制日报 - 2026-12-23</title>
+      <link>https://JohnneyLee.github.io/control-trend-digest/daily/2026-12-23.html</link>
+      <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-12-23.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>入选 3 个仓库：yusongmin1/My_unitree_go2_gym、bmcox2/booster_mjlab、laddermoon/combatbench</description>
+    </item>
+
+    <item>
       <title>四足与人形机器人强化学习运动控制日报 - 2026-12-22</title>
       <link>https://JohnneyLee.github.io/control-trend-digest/daily/2026-12-22.html</link>
       <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-12-22.html</guid>
@@ -236,14 +244,6 @@
       <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-11-24.html</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <description>入选 20 个仓库：fraisasghar/Autonomous-Vehicle-State-Estimation-Optimal-Control.、gazebosim/gz-sim、carla-simulator/carla、acados/acados、omnilink-tech/omnisim</description>
-    </item>
-
-    <item>
-      <title>控制理论导向 GitHub 趋势日报 - 2026-11-23</title>
-      <link>https://JohnneyLee.github.io/control-trend-digest/daily/2026-11-23.html</link>
-      <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-11-23.html</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>入选 18 个仓库：carla-simulator/carla、acados/acados、omnilink-tech/omnisim、darshmenon/rosnav、meco-group/fatrop</description>
     </item>
   </channel>
 </rss>
