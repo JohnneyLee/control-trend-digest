@@ -7,6 +7,14 @@
     <language>zh-CN</language>
     
     <item>
+      <title>四足与人形机器人强化学习运动控制日报 - 2026-12-29</title>
+      <link>https://JohnneyLee.github.io/control-trend-digest/daily/2026-12-29.html</link>
+      <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-12-29.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>入选 3 个仓库：EmberLuo/wheel_quadruped_genesis、YifanFang1/Robo-Baby-Steps、mesozoic-labs/mesozoic-labs</description>
+    </item>
+
+    <item>
       <title>四足与人形机器人强化学习运动控制日报 - 2026-12-28</title>
       <link>https://JohnneyLee.github.io/control-trend-digest/daily/2026-12-28.html</link>
       <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-12-28.html</guid>
@@ -236,14 +244,6 @@
       <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-11-30.html</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>入选 5 个仓库：vividblueprint/genesis_simple_go2_training、laddermoon/combatbench、BigWhiteCPN/Training-of-Humanoid-Robot-Maze-Navigation-Based-on-SAC-Reinforcement-Learning、embodied-ai-nexus/Eden、AbduEhab/r1-isaaclab</description>
-    </item>
-
-    <item>
-      <title>四足与人形机器人强化学习运动控制日报 - 2026-11-29</title>
-      <link>https://JohnneyLee.github.io/control-trend-digest/daily/2026-11-29.html</link>
-      <guid>https://JohnneyLee.github.io/control-trend-digest/daily/2026-11-29.html</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>入选 3 个仓库：Kitjesen/lope_rl_lab、Kitjesen/thunder_rl_lab、nisaral/GazeMate</description>
     </item>
   </channel>
 </rss>
